@@ -1,6 +1,6 @@
 ## Andrey Santos
 
-Olá, sou o Andrey Santos, estudante de Sistemas de Informação com interesse na área de dados.
+Olá, sou o Andrey Santos, estudante de Sistemas de Informação.
 
 #### Projetos em destaque
 
