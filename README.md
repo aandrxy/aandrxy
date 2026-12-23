@@ -4,7 +4,7 @@ Olá, sou o Andrey Santos, estudante de Sistemas de Informação.
 
 #### Projetos em destaque
 
-- **[Gestão de Vistorias](https://github.com/aandrxy/gestao-vistorias-automate)**: Sistema de vistorias pós-obra com Power Automate, SharePoint, Forms e Excel.
+- **[Gestão de Vistorias](https://github.com/aandrxy/gestao-vistorias-automate)**: Sistema de vistorias com Power Automate, SharePoint, Forms e Excel.
 - **[DiabetesScan](https://github.com/aandrxy/diabetes-scan)**: Predição de risco de Diabetes Tipo 2 com machine learning e explicabilidade via SHAP.
 - **[Visual Law](https://github.com/aandrxy/visual-law-ia)**: API REST com anonimização de dados, criptografia e conformidade com a LGPD.
 - **[Calculadora de Iluminação](https://aandrxy.github.io/calculadora-iluminacao/)**: Ferramenta web para dimensionamento de iluminação de ambientes.
